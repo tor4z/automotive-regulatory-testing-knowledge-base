@@ -1,0 +1,650 @@
+{
+ "cn/01_政策法规/智能网联汽车道路测试与示范应用管理规范（试行）_工信部等三部门_2021.pdf": {
+  "raw": "raw/cn-policy/000-policy-2021-000.md",
+  "ocr": false,
+  "topic": "cn-policy",
+  "chars": 9529
+ },
+ "cn/01_政策法规/关于开展智能网联汽车准入和上路通行试点工作的通知_四部门_2023.pdf": {
+  "raw": "raw/cn-policy/001-policy-2023-001.md",
+  "ocr": false,
+  "topic": "cn-policy",
+  "chars": 3424
+ },
+ "cn/01_政策法规/智能网联汽车准入和上路通行试点实施指南（试行）_2023_工信部等四部门.pdf": {
+  "raw": "raw/cn-policy/002-policy-2023-002.md",
+  "ocr": false,
+  "topic": "cn-policy",
+  "chars": 18022
+ },
+ "cn/01_政策法规/自动驾驶汽车运输安全服务指南（试行）_交通运输部办公厅_2023.pdf": {
+  "raw": "raw/cn-policy/003-policy-2023-003.md",
+  "ocr": false,
+  "topic": "cn-policy",
+  "chars": 4240
+ },
+ "cn/01_政策法规/关于进一步加强智能网联汽车产品准入、召回及软件在线升级管理的通知_工信部市场监管总局_2025.pdf": {
+  "raw": "raw/cn-policy/004-policy-2025-004.md",
+  "ocr": false,
+  "topic": "cn-policy",
+  "chars": 3331
+ },
+ "cn/01_政策法规/关于开展智能网联汽车“车路云一体化”应用试点工作的通知_五部门_2024.pdf": {
+  "raw": "raw/cn-policy/005-policy-2024-005.md",
+  "ocr": false,
+  "topic": "cn-policy",
+  "chars": 3955
+ },
+ "cn/01_政策法规/国家车联网产业标准体系建设指南（智能网联汽车）（2023版）.pdf": {
+  "raw": "raw/cn-policy/006-policy-2023-006.md",
+  "ocr": false,
+  "topic": "cn-policy",
+  "chars": 14452
+ },
+ "cn/03_地方性法规/北京市自动驾驶汽车条例_2024年通过_2025年4月1日施行.pdf": {
+  "raw": "raw/cn-local/007-local-2024-007.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 7235
+ },
+ "cn/03_地方性法规/北京市自动驾驶汽车道路测试与示范应用办法（试行）_2026.pdf": {
+  "raw": "raw/cn-local/008-local-2026-008.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 2668
+ },
+ "cn/03_地方性法规/北京市自动驾驶汽车安全评估办法（试行）_2026.pdf": {
+  "raw": "raw/cn-local/009-local-2026-009.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 2006
+ },
+ "cn/03_地方性法规/北京市自动驾驶汽车道路应用试点车辆安全检测办法（试行）_2026.pdf": {
+  "raw": "raw/cn-local/010-local-2026-010.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 2724
+ },
+ "cn/03_地方性法规/北京市依法推进自动驾驶汽车创新应用实施方案_2026.pdf": {
+  "raw": "raw/cn-local/011-local-2026-011.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 4373
+ },
+ "cn/03_地方性法规/北京市自动驾驶汽车道路应用试点办法_2025.pdf": {
+  "raw": "raw/cn-local/012-local-2025-012.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 3247
+ },
+ "cn/03_地方性法规/深圳经济特区智能网联汽车管理条例_2022.pdf": {
+  "raw": "raw/cn-local/013-local-2022-013.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 14388
+ },
+ "cn/03_地方性法规/上海市浦东新区促进无驾驶人智能网联汽车创新应用规定_2022.pdf": {
+  "raw": "raw/cn-local/014-local-2022-014.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 7040
+ },
+ "cn/03_地方性法规/上海市浦东新区促进无驾驶人智能网联汽车创新应用规定实施细则_2025.pdf": {
+  "raw": "raw/cn-local/015-local-2025-015.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 10655
+ },
+ "cn/02_国家标准/GB_T 40429-2021 汽车驾驶自动化分级.pdf": {
+  "raw": "raw/cn-standards/016-doc-2021-016.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 9496
+ },
+ "cn/02_国家标准/GB_T 41798-2022 智能网联汽车 自动驾驶功能场地试验方法及要求.pdf": {
+  "raw": "raw/cn-standards/017-doc-2022-017.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 18867
+ },
+ "cn/02_国家标准/GB 44495-2024 汽车整车信息安全技术要求.pdf": {
+  "raw": "raw/cn-standards/018-gb-44495-2024.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 16184
+ },
+ "cn/02_国家标准/GB 44496-2024 汽车软件升级通用技术要求.pdf": {
+  "raw": "raw/cn-standards/019-gb-44496-2024.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 7949
+ },
+ "cn/02_国家标准/GB 44497-2024 智能网联汽车 自动驾驶数据记录系统.pdf": {
+  "raw": "raw/cn-standards/020-gb-44497-2024.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 29507
+ },
+ "cn/02_国家标准/GB 47955-2026 智能网联汽车 组合驾驶辅助系统安全要求.pdf": {
+  "raw": "raw/cn-standards/021-gb-47955-2026.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 129835
+ },
+ "cn/04_技术文件/智能网联汽车自动驾驶功能测试规程（试行）_2018_中国智能网联汽车产业创新联盟.pdf": {
+  "raw": "raw/cn-tech/022-tech-2018-022.md",
+  "ocr": false,
+  "topic": "cn-tech",
+  "chars": 23138
+ },
+ "cn/04_技术文件/《智能网联汽车 组合驾驶辅助系统安全要求》征求意见稿_2025-09_工信部.pdf": {
+  "raw": "raw/cn-tech/023-tech-2025-023.md",
+  "ocr": false,
+  "topic": "cn-tech",
+  "chars": 128835
+ },
+ "cn/04_技术文件/《智能网联汽车 自动驾驶系统安全要求》征求意见稿_2026-02_工信部.pdf": {
+  "raw": "raw/cn-tech/024-tech-2026-024.md",
+  "ocr": false,
+  "topic": "cn-tech",
+  "chars": 69802
+ },
+ "cn/04_技术文件/《智能网联汽车 自动驾驶系统安全要求》征求意见稿 编制说明_2026-02_工信部.pdf": {
+  "raw": "raw/cn-tech/025-tech-2026-025.md",
+  "ocr": false,
+  "topic": "cn-tech",
+  "chars": 25462
+ },
+ "cn/04_技术文件/GB 47955-2026 智能网联汽车 组合驾驶辅助系统安全要求 应用指南_2026-11_汽标委.pdf": {
+  "raw": "raw/cn-tech/026-gb-47955-2026.md",
+  "ocr": false,
+  "topic": "cn-tech",
+  "chars": 70688
+ },
+ "cn/04_技术文件/汽标委关于发送GB 47955-2026应用指南的通知_汽标委〔2026〕187号.pdf": {
+  "raw": "raw/cn-tech/027-gb-47955-2026.md",
+  "ocr": false,
+  "topic": "cn-tech",
+  "chars": 464
+ },
+ "cn/04_技术文件/GB_T 41798 智能网联汽车 自动驾驶功能场地试验方法及要求 征求意见稿_2020-12_汽标委.pdf": {
+  "raw": "raw/cn-tech/028-tech-2020-028.md",
+  "ocr": false,
+  "topic": "cn-tech",
+  "chars": 17439
+ },
+ "cn/04_技术文件/GB 44495-2024 国家标准第1号修改单（报批稿）_2025.pdf": {
+  "raw": "raw/cn-tech/029-gb-44495-2024.md",
+  "ocr": false,
+  "topic": "cn-tech",
+  "chars": 660
+ },
+ "cn/04_技术文件/GB 44496-2024 国家标准第1号修改单（报批稿）_2025.pdf": {
+  "raw": "raw/cn-tech/030-gb-44496-2024.md",
+  "ocr": false,
+  "topic": "cn-tech",
+  "chars": 771
+ },
+ "cn/04_技术文件/GB 44495-2024 国家标准第1号修改单（征求意见稿）编制说明_2025-08.pdf": {
+  "raw": "raw/cn-tech/031-gb-44495-2024.md",
+  "ocr": false,
+  "topic": "cn-tech",
+  "chars": 20813
+ },
+ "cn/04_技术文件/智能网联车辆自动驾驶功能通用检测项目_浙江省_附件2.pdf": {
+  "raw": "raw/cn-tech/032-tech-nd-032.md",
+  "ocr": false,
+  "topic": "cn-tech",
+  "chars": 417
+ },
+ "international/01_UNECE/UN_R157_ALKS_自动车道保持系统_2024快照.pdf": {
+  "raw": "raw/intl-un/033-un-r157.md",
+  "ocr": false,
+  "topic": "intl-un",
+  "chars": 133140
+ },
+ "international/01_UNECE/UN_R155_CSMS_网络安全管理体系_2023快照.pdf": {
+  "raw": "raw/intl-un/034-un-r155.md",
+  "ocr": false,
+  "topic": "intl-un",
+  "chars": 74909
+ },
+ "international/01_UNECE/UN_R156_SUMS_软件升级与软件升级管理体系_2021_OJ.pdf": {
+  "raw": "raw/intl-un/035-un-r156.md",
+  "ocr": false,
+  "topic": "intl-un",
+  "chars": 41254
+ },
+ "international/01_UNECE/UN_R171_DCAS_驾驶员控制辅助系统_2024_OJ.pdf": {
+  "raw": "raw/intl-un/036-un-r171.md",
+  "ocr": false,
+  "topic": "intl-un",
+  "chars": 213876
+ },
+ "international/02_EU/Regulation_EU_2022-1426_自动驾驶系统型式认证.pdf": {
+  "raw": "raw/intl-eu/037-eu-2022-037.md",
+  "ocr": false,
+  "topic": "intl-eu",
+  "chars": 165299
+ },
+ "international/02_EU/Regulation_EU_2019-2144_GSR_general_safety.pdf": {
+  "raw": "raw/intl-eu/038-eu-2019-038.md",
+  "ocr": false,
+  "topic": "intl-eu",
+  "chars": 117824
+ },
+ "international/03_US/NHTSA_FMVSS_127_轻型车自动紧急制动_最终规则_2024.pdf": {
+  "raw": "raw/intl-us/039-us-2024-039.md",
+  "ocr": false,
+  "topic": "intl-us",
+  "chars": 654644
+ },
+ "international/03_US/California_DMV_自动驾驶车辆法规_13CCR227.pdf": {
+  "raw": "raw/intl-us/040-us-nd-040.md",
+  "ocr": false,
+  "topic": "intl-us",
+  "chars": 1570
+ },
+ "international/03_US/California_13CCR_Article_3.7_自动驾驶车辆测试条款.pdf": {
+  "raw": "raw/intl-us/041-us-nd-041.md",
+  "ocr": false,
+  "topic": "intl-us",
+  "chars": 122353
+ },
+ "international/03_US/California_13CCR_Article_3.8_自动驾驶车辆部署条款.pdf": {
+  "raw": "raw/intl-us/042-us-nd-042.md",
+  "ocr": false,
+  "topic": "intl-us",
+  "chars": 85609
+ },
+ "international/03_US/California_13CCR_Article_3.7_2026年1月修订草案.pdf": {
+  "raw": "raw/intl-us/043-us-2026-043.md",
+  "ocr": false,
+  "topic": "intl-us",
+  "chars": 169207
+ },
+ "international/03_US/California_13CCR_Article_3.8_2026年1月修订草案.pdf": {
+  "raw": "raw/intl-us/044-us-2026-044.md",
+  "ocr": false,
+  "topic": "intl-us",
+  "chars": 100517
+ },
+ "international/04_香港/自动驾驶车辆测试及先导使用实务守则_2024-03_香港运输署.pdf": {
+  "raw": "raw/intl-other/045-intl-2024-045.md",
+  "ocr": false,
+  "topic": "intl-other",
+  "chars": 33224
+ },
+ "cn/01_政策法规/关于加强智能网联汽车生产企业及产品准入管理的意见_工信部_2021.pdf": {
+  "raw": "raw/cn-policy/046-policy-2021-046.md",
+  "ocr": false,
+  "topic": "cn-policy",
+  "chars": 2711
+ },
+ "cn/01_政策法规/汽车数据安全管理若干规定（试行）_网信办等五部门_2021.pdf": {
+  "raw": "raw/cn-policy/047-policy-2021-047.md",
+  "ocr": false,
+  "topic": "cn-policy",
+  "chars": 3865
+ },
+ "cn/01_政策法规/关于试行汽车安全沙盒监管制度的通告_五部门_2022.pdf": {
+  "raw": "raw/cn-policy/048-policy-2022-048.md",
+  "ocr": false,
+  "topic": "cn-policy",
+  "chars": 2186
+ },
+ "cn/01_政策法规/关于进一步加强汽车远程升级（OTA）技术召回监管的通知_市场监管总局办公厅_2020.pdf": {
+  "raw": "raw/cn-policy/049-policy-2020-049.md",
+  "ocr": false,
+  "topic": "cn-policy",
+  "chars": 1582
+ },
+ "cn/02_国家标准/GB_T 44721-2024 智能网联汽车 自动驾驶系统通用技术要求.pdf": {
+  "raw": "raw/cn-standards/050-doc-2024-050.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 16784
+ },
+ "cn/02_国家标准/GB_T 45312-2025 智能网联汽车 自动驾驶系统设计运行条件.pdf": {
+  "raw": "raw/cn-standards/051-doc-2025-051.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 24415
+ },
+ "cn/03_地方性法规/上海市智能网联汽车测试与应用管理办法_沪府令60号_2022.pdf": {
+  "raw": "raw/cn-local/052-local-2022-052.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 7284
+ },
+ "cn/03_地方性法规/杭州市智能网联车辆测试与应用促进条例_2024.pdf": {
+  "raw": "raw/cn-local/053-local-2024-053.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 9378
+ },
+ "cn/03_地方性法规/无锡市车联网发展促进条例_2023.pdf": {
+  "raw": "raw/cn-local/054-local-2023-054.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 6287
+ },
+ "cn/03_地方性法规/重庆市智能网联汽车道路测试与应用实施细则（试行）_渝经信规范〔2022〕13号.pdf": {
+  "raw": "raw/cn-local/055-local-2022-055.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 15196
+ },
+ "cn/03_地方性法规/天津市智能网联汽车道路测试与示范应用实施细则（试行）_津交规〔2022〕1号.pdf": {
+  "raw": "raw/cn-local/056-local-2022-056.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 4830
+ },
+ "cn/03_地方性法规/成都市智能网联汽车道路测试、示范应用与示范运营管理规范实施细则（试行）_成经信规〔2024〕13号.pdf": {
+  "raw": "raw/cn-local/057-local-2024-057.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 11544
+ },
+ "cn/03_地方性法规/广州市智能网联汽车创新发展条例_2025.pdf": {
+  "raw": "raw/cn-local/058-local-2025-058.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 8550
+ },
+ "cn/03_地方性法规/武汉市智能网联汽车发展促进条例_2024.pdf": {
+  "raw": "raw/cn-local/059-local-2024-059.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 8128
+ },
+ "cn/03_地方性法规/广东省智能网联汽车道路测试与示范应用管理办法（试行）_粤工信规字〔2022〕4号.pdf": {
+  "raw": "raw/cn-local/060-local-2022-060.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 3349
+ },
+ "cn/03_地方性法规/深圳市智能网联汽车道路测试与示范应用管理实施细则_2026.pdf": {
+  "raw": "raw/cn-local/061-local-2026-061.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 9335
+ },
+ "cn/03_地方性法规/河北省智能网联汽车道路测试与示范应用实施细则_冀工信装〔2024〕31号.pdf": {
+  "raw": "raw/cn-local/062-local-2024-062.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 9460
+ },
+ "cn/03_地方性法规/山东省智能网联汽车道路测试与示范应用管理办法（试行）_鲁工信装〔2025〕234号.pdf": {
+  "raw": "raw/cn-local/063-local-2025-063.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 13572
+ },
+ "international/01_UNECE/UN_R079_转向设备_Rev5_2024快照.pdf": {
+  "raw": "raw/intl-un/064-un-r079.md",
+  "ocr": false,
+  "topic": "intl-un",
+  "chars": 196391
+ },
+ "international/01_UNECE/UN_R152_AEBS_高级紧急制动系统_Rev2_2024快照.pdf": {
+  "raw": "raw/intl-un/065-un-r152.md",
+  "ocr": false,
+  "topic": "intl-un",
+  "chars": 87861
+ },
+ "international/02_EU/UK_Automated_Vehicles_Act_2024.pdf": {
+  "raw": "raw/intl-eu/066-eu-2024-066.md",
+  "ocr": false,
+  "topic": "intl-eu",
+  "chars": 208392
+ },
+ "cn/03_地方性法规/河南省智能网联汽车道路测试与示范管理办法（试行）_豫工信联装〔2021〕120号.pdf": {
+  "raw": "raw/cn-local/067-local-2021-067.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 6509
+ },
+ "cn/03_地方性法规/安徽省智能网联汽车道路测试与示范应用管理规范实施细则（试行）_2025.pdf": {
+  "raw": "raw/cn-local/068-local-2025-068.md",
+  "ocr": true,
+  "topic": "cn-local",
+  "chars": 14161
+ },
+ "cn/03_地方性法规/南京市智能网联汽车道路测试、示范应用与商业化试点管理实施细则（试行）_宁工信规〔2025〕1号.pdf": {
+  "raw": "raw/cn-local/069-local-2025-069.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 15104
+ },
+ "cn/03_地方性法规/无锡市智能网联汽车道路测试与示范应用管理实施细则_锡工信规发〔2022〕5号.pdf": {
+  "raw": "raw/cn-local/070-local-2022-070.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 765
+ },
+ "cn/03_地方性法规/湖南省智能网联汽车道路测试与示范应用管理实施细则（试行）_湘工信装备〔2022〕375号.pdf": {
+  "raw": "raw/cn-local/071-local-2022-071.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 651
+ },
+ "cn/03_地方性法规/安阳市智能网联汽车道路测试与示范应用管理实施细则（试行）_2024.pdf": {
+  "raw": "raw/cn-local/072-local-2024-072.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 7550
+ },
+ "cn/03_地方性法规/福州市智能网联汽车道路测试与示范应用管理实施细则_2025.pdf": {
+  "raw": "raw/cn-local/073-local-2025-073.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 16171
+ },
+ "cn/03_地方性法规/福州市智能网联汽车道路测试与示范应用管理实施细则（试行）_榕工信行规〔2023〕22号.pdf": {
+  "raw": "raw/cn-local/074-local-2023-074.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 16535
+ },
+ "cn/03_地方性法规/西咸新区智能网联汽车道路测试和示范应用管理实施细则（试行）_征求意见稿_2026.pdf": {
+  "raw": "raw/cn-local/075-local-2026-075.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 14614
+ },
+ "cn/03_地方性法规/吉林省智能网联汽车道路测试与示范应用管理实施细则（试行）_吉工信办联〔2022〕7号.pdf": {
+  "raw": "raw/cn-local/076-local-2022-076.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 394
+ },
+ "cn/03_地方性法规/贵阳贵安智能网联汽车道路测试与示范应用实施细则（试行）_筑交通〔2023〕51号.pdf": {
+  "raw": "raw/cn-local/077-local-2023-077.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 11555
+ },
+ "cn/03_地方性法规/广州市智能网联汽车与无人驾驶装备道路测试及示范活动管理办法_穗交运规字〔2025〕5号.pdf": {
+  "raw": "raw/cn-local/078-local-2025-078.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 10849
+ },
+ "cn/03_地方性法规/苏州市智能网联汽车道路测试与示范应用管理实施细则（试行）_苏工信装备发〔2022〕5号.pdf": {
+  "raw": "raw/cn-local/079-local-2022-079.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 17448
+ },
+ "cn/03_地方性法规/嘉兴市智能网联车辆道路测试与示范应用管理实施细则_嘉经信技装〔2025〕53号.pdf": {
+  "raw": "raw/cn-local/080-local-2025-080.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 11040
+ },
+ "cn/03_地方性法规/珠海市智能网联汽车道路测试与示范应用实施细则（试行）_珠交字〔2025〕492号.pdf": {
+  "raw": "raw/cn-local/081-local-2025-081.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 16994
+ },
+ "cn/03_地方性法规/内蒙古自治区智能网联汽车道路测试、示范应用和商业化试点管理办法（暂行）_2026.pdf": {
+  "raw": "raw/cn-local/082-local-2026-082.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 13046
+ },
+ "cn/03_地方性法规/云南省智能网联汽车道路测试与示范应用管理办法（试行）_2025.pdf": {
+  "raw": "raw/cn-local/083-local-2025-083.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 14581
+ },
+ "cn/03_地方性法规/昆明市智能网联汽车道路测试与示范应用管理实施细则（试行）_2024.pdf": {
+  "raw": "raw/cn-local/084-local-2024-084.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 13343
+ },
+ "cn/03_地方性法规/景德镇市智能网联汽车道路测试与示范应用管理实施细则（试行）_2025.pdf": {
+  "raw": "raw/cn-local/085-local-2025-085.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 10090
+ },
+ "cn/03_地方性法规/巴彦淖尔市智能网联汽车与功能型无人车道路测试与示范应用管理实施细则_2026.pdf": {
+  "raw": "raw/cn-local/086-local-2026-086.md",
+  "ocr": false,
+  "topic": "cn-local",
+  "chars": 15570
+ },
+ "international/01_UNECE/UN_R160_EDR_事件数据记录系统_2025快照.pdf": {
+  "raw": "raw/intl-un/087-un-r160.md",
+  "ocr": false,
+  "topic": "intl-un",
+  "chars": 46832
+ },
+ "international/01_UNECE/UN_R158_倒车探测装置_OJ.pdf": {
+  "raw": "raw/intl-un/088-un-r158.md",
+  "ocr": false,
+  "topic": "intl-un",
+  "chars": 95857
+ },
+ "international/01_UNECE/UN_R159_MOIS_起步信息提示系统_OJ.pdf": {
+  "raw": "raw/intl-un/089-un-r159.md",
+  "ocr": false,
+  "topic": "intl-un",
+  "chars": 54851
+ },
+ "international/01_UNECE/UN_R171_DCAS_2025版_OJ.pdf": {
+  "raw": "raw/intl-un/090-un-r171.md",
+  "ocr": false,
+  "topic": "intl-un",
+  "chars": 235047
+ },
+ "international/02_EU/Regulation_EU_2024-1689_人工智能法案_AI_Act.pdf": {
+  "raw": "raw/intl-eu/091-eu-2024-091.md",
+  "ocr": false,
+  "topic": "intl-eu",
+  "chars": 602401
+ },
+ "international/05_日本/日本国土交通省_自動運転車の安全確保に関するガイドライン.pdf": {
+  "raw": "raw/intl-other/092-intl-nd-092.md",
+  "ocr": false,
+  "topic": "intl-other",
+  "chars": 9992
+ },
+ "international/05_日本/日本国土交通省_自動運転移動サービス社会実装・事業化の手引き.pdf": {
+  "raw": "raw/intl-other/093-intl-nd-093.md",
+  "ocr": false,
+  "topic": "intl-other",
+  "chars": 88002
+ },
+ "international/05_日本/日本国土交通省_自動運転を巡る動きについて.pdf": {
+  "raw": "raw/intl-other/094-intl-nd-094.md",
+  "ocr": false,
+  "topic": "intl-other",
+  "chars": 5030
+ },
+ "international/06_德国/德国_AFGBV_自动驾驶车辆许可与运行条例.pdf": {
+  "raw": "raw/intl-other/095-intl-nd-095.md",
+  "ocr": false,
+  "topic": "intl-other",
+  "chars": 100509
+ },
+ "cn/02_国家标准/GB_T 44464-2024 汽车数据通用要求.pdf": {
+  "raw": "raw/cn-standards/096-doc-2024-096.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 17714
+ },
+ "cn/02_国家标准/GB_T 43766-2024 智能网联汽车 运行安全测试技术要求.pdf": {
+  "raw": "raw/cn-standards/097-doc-2024-097.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 10916
+ },
+ "cn/02_国家标准/GB_T 44850-2024 智能网联汽车 运行安全测试项目和方法.pdf": {
+  "raw": "raw/cn-standards/098-doc-2024-098.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 43140
+ },
+ "cn/02_国家标准/GB_T 44719-2024 智能网联汽车 自动驾驶功能道路试验方法及要求.pdf": {
+  "raw": "raw/cn-standards/099-doc-2024-099.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 8149
+ },
+ "cn/02_国家标准/GB_T 47025-2026 智能网联汽车 自动驾驶功能仿真试验方法及要求.pdf": {
+  "raw": "raw/cn-standards/100-doc-2026-100.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 129110
+ },
+ "cn/02_国家标准/GB_T 47031-2026 智能网联汽车 自动泊车系统性能要求与试验方法.pdf": {
+  "raw": "raw/cn-standards/101-doc-2026-101.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 34364
+ },
+ "cn/02_国家标准/GB_T 44461.1-2024 智能网联汽车 组合驾驶辅助系统技术要求及试验方法 第1部分 单车道行驶控制.pdf": {
+  "raw": "raw/cn-standards/102-doc-2024-102.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 11611
+ },
+ "cn/02_国家标准/GB_T 44461.2-2024 智能网联汽车 组合驾驶辅助系统技术要求及试验方法 第2部分 多车道行驶控制.pdf": {
+  "raw": "raw/cn-standards/103-doc-2024-103.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 15661
+ },
+ "cn/02_国家标准/GB_T 43758.1-2024 智能网联汽车 运行安全测试环境技术条件 第1部分 公共道路.pdf": {
+  "raw": "raw/cn-standards/104-doc-2024-104.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 10622
+ },
+ "cn/02_国家标准/GB_T 43758.2-2024 智能网联汽车 运行安全测试环境技术条件 第2部分 半开放道路.pdf": {
+  "raw": "raw/cn-standards/105-doc-2024-105.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 9004
+ },
+ "cn/02_国家标准/GB_T 44373-2024 智能网联汽车 术语和定义.pdf": {
+  "raw": "raw/cn-standards/106-doc-2024-106.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 8923
+ },
+ "cn/02_国家标准/GB_T 43119-2023 自动驾驶封闭测试场地建设技术要求.pdf": {
+  "raw": "raw/cn-standards/107-doc-2023-107.md",
+  "ocr": true,
+  "topic": "cn-standards",
+  "chars": 7460
+ }
+}
